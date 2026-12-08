@@ -10,6 +10,7 @@ The team was founded by [Zhizheng Wu](https://drwuz.com/). This organization hos
 
 | Project | What it does | Venue | Links |
 |---|---|---|---|
+| [AmphionLive](https://github.com/AmphionTeam/AmphionLive) | Full-duplex voice interaction with live interruptions, tool calls and coding-agent delegation | | [Models](https://huggingface.co/AmphionLive/models) · [Data](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) · [Demo](https://amphionlive.github.io/) |
 | [Jarvis](https://github.com/AmphionTeam/Jarvis) | Full-duplex conversation connected to background reasoning, tools and memory | arXiv 2026 | [Paper](https://arxiv.org/abs/2610.23804) · [Demo](https://amphionteam.github.io/Jarvis-Demo/) |
 | [AURAL](https://github.com/AmphionTeam/AURAL) | Adaptive latent reasoning with joint chunks for speech language models | arXiv 2026 | [Paper](https://arxiv.org/abs/2610.01560) |
 | [FlexiSLM](https://github.com/AmphionTeam/FlexiSLM) | A spoken language model with dynamic and controllable frame rates | EMNLP 2026 | [Paper](https://arxiv.org/abs/2606.31247) · [Demo](https://flexislm.github.io) |
