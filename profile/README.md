@@ -38,6 +38,7 @@ The team was founded by [Zhizheng Wu](https://drwuz.com/). This organization hos
 
 | Project | What it does | Venue | Links |
 |---|---|---|---|
+| [EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) | 55.8k generated hours of two-channel dialogue in ten languages for full-duplex speech training | | |
 | [Emilia-NV](https://github.com/AmphionTeam/Emilia-NV) | Mandarin speech dataset with word-level annotation of non-verbal vocalizations | arXiv 2025 | [Paper](https://arxiv.org/abs/2508.04195) · [Demo](https://nvspeech170k.github.io/) · [Data](https://huggingface.co/datasets/amphion/Emilia-NV) |
 | [NV-Bench](https://github.com/AmphionTeam/NV-Bench) | Benchmark for non-verbal vocalization synthesis in expressive text-to-speech | arXiv 2026 | [Paper](https://arxiv.org/abs/2603.15352) · [Demo](https://charlesnii.github.io/nvbench.github.io/) |
 | [SpeechJudge](https://github.com/AmphionTeam/SpeechJudge) | Dataset, benchmark and reward model for judging speech naturalness | arXiv 2025 | [Paper](https://arxiv.org/abs/2511.07931) · [Demo](https://speechjudge.github.io/) |
